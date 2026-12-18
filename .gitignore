@@ -1,0 +1,28 @@
+# Never commit target data or secrets
+targets/
+recon-output/
+output/
+*.scope
+scope.txt
+out-of-scope.txt
+notes/private/
+.env
+*.env
+config/notify-provider-config.yaml
+*.key
+*.pem
+
+# Tool artifacts
+*.burp
+*.caido
+nuclei-templates/
+resume.cfg
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc

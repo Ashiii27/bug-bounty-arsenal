@@ -1,0 +1,50 @@
+id: generic-exposed-env-file
+
+info:
+  name: Exposed .env File
+  author: ashiii27
+  severity: high
+  description: >
+    Detects a publicly accessible .env file that may leak application secrets
+    (DB credentials, API keys, framework keys). Generic — no target-specific data.
+  reference:
+    - https://owasp.org/Top10/2025/
+  tags: exposure,config,env,misconfig
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/.env"
+      - "{{BaseURL}}/.env.local"
+      - "{{BaseURL}}/.env.backup"
+
+    stop-at-first-match: true
+    matchers-condition: and
+    matchers:
+      - type: regex
+        part: body
+        regex:
+          - "(?m)^\\s*[A-Z0-9_]+\\s*=" # KEY=VALUE lines
+      - type: word
+        part: body
+        words:
+          - "APP_KEY"
+          - "DB_PASSWORD"
+          - "SECRET"
+          - "API_KEY"
+        condition: or
+      - type: status
+        status:
+          - 200
+      - type: word
+        part: header
+        words:
+          - "text/html"
+        negative: true   # avoid matching HTML error pages
+
+    extractors:
+      - type: regex
+        part: body
+        name: leaked_keys
+        regex:
+          - "(?m)^\\s*([A-Z0-9_]+)\\s*="
