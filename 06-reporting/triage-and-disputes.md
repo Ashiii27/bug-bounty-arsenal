@@ -1,4 +1,4 @@
-# ⚖️ Triage, Duplicates & Disputes
+# Triage, Duplicates & Disputes
 
 ## The triage lifecycle
 `New → Triaged (accepted) → (Bounty awarded) → Resolved → (Disclosed)`

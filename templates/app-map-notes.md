@@ -1,11 +1,11 @@
 # App Map — <program / app name>
 
 ## Policy quick ref
-- In scope: 
-- Out of scope: 
-- Excluded bug types: 
-- Rate limit / required header: 
-- Test accounts / email convention: 
+- In scope:
+- Out of scope:
+- Excluded bug types:
+- Rate limit / required header:
+- Test accounts / email convention:
 - Safe harbor: yes/no
 
 ## Roles
@@ -38,15 +38,15 @@
 - <e.g. trial → active → canceled>
 
 ## Third parties / integrations
-- OAuth providers: 
-- Payment: 
-- File storage / CDN: 
-- AI/LLM features: 
-- Webhooks / "fetch URL": 
+- OAuth providers:
+- Payment:
+- File storage / CDN:
+- AI/LLM features:
+- Webhooks / "fetch URL":
 
 ## Interesting observations
-- 
-- 
+-
+-
 
 ## Tested (so I don't redo)
 | Area | What I tried | Result |

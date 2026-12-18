@@ -1,4 +1,4 @@
-# 🏁 Race Conditions
+# Race Conditions
 
 ## What it is
 Two+ requests processed concurrently hit a window where checks and actions aren't atomic (TOCTOU). Classic "limit-overrun" bugs.

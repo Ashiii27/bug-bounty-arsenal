@@ -1,4 +1,4 @@
-# 📜 Wordlists & Payload Collections
+# Wordlists & Payload Collections
 
 Good wordlists matter more than big ones. Context-specific beats raw size.
 

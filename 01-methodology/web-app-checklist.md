@@ -1,4 +1,4 @@
-# ✅ Web Application Testing Checklist
+# Web Application Testing Checklist
 
 Copy this into your notes per target. Not every item applies to every app: tick what you've tested, cross out what's N/A.
 

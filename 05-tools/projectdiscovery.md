@@ -1,4 +1,4 @@
-# 🛰️ The ProjectDiscovery Suite
+# The ProjectDiscovery Suite
 
 [ProjectDiscovery](https://projectdiscovery.io) builds the de-facto open-source recon/scanning stack. The tools chain together via stdin/stdout.
 

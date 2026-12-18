@@ -14,8 +14,8 @@ Track programs and status at a glance. (Keep anything target-sensitive out of pu
 | | | | | New/Triaged/Dup/Resolved | | |
 
 ## Ideas backlog (cross-target)
-- [ ] 
-- [ ] 
+- [ ]
+- [ ]
 
 ## Monitoring set up
 | Target | Monitor (subs/JS) | Cron | Last new asset |
@@ -23,7 +23,7 @@ Track programs and status at a glance. (Keep anything target-sensitive out of pu
 | | | | |
 
 ## Monthly review
-- Hours: 
-- Reports sent / valid: 
-- Earnings: 
+- Hours:
+- Reports sent / valid:
+- Earnings:
 - What worked / what to change:

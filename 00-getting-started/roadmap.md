@@ -1,4 +1,4 @@
-# 🛣️ Learning Roadmap: Zero → First Bounty
+# Learning Roadmap: Zero → First Bounty
 
 This is a realistic path. Most people take **3–9 months** to their first valid paid bug. Don't skip the fundamentals: they're what let you find bugs that scanners and AI tools miss.
 
@@ -13,7 +13,7 @@ This is a realistic path. Most people take **3–9 months** to their first valid
 | Browser security model | Same-Origin Policy, cookies, SameSite, CSP, iframes, postMessage | [web.dev Security](https://web.dev/explore/secure) |
 | Auth concepts | Sessions vs tokens, JWT, OAuth 2.0/OIDC, SAML at a high level | [oauth.net](https://oauth.net/2/) |
 
-> 💡 **Build a small app** (login, profile, file upload, API) in any framework. Then break it. Nothing teaches access control bugs faster.
+>  **Build a small app** (login, profile, file upload, API) in any framework. Then break it. Nothing teaches access control bugs faster.
 
 ## Phase 1: Core web vulnerabilities (1–3 months)
 

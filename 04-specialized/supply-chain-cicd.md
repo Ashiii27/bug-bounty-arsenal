@@ -1,4 +1,4 @@
-# 🔗 Supply Chain & CI/CD
+# Supply Chain & CI/CD
 
 **A03 (Software Supply Chain Failures) is new to OWASP Top 10:2025** — reflecting real attacks on how software is built and delivered.
 

@@ -1,4 +1,4 @@
-# 📊 Severity & CVSS 4.0
+# Severity & CVSS 4.0
 
 Most platforms use **CVSS** (often 3.1, increasingly **4.0**) or a platform taxonomy (Bugcrowd **VRT**). Know how your program rates, and rate honestly.
 

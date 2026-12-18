@@ -1,4 +1,4 @@
-# 🛰️ Server-Side Request Forgery (SSRF)
+# Server-Side Request Forgery (SSRF)
 
 **Folded into A01 Broken Access Control in OWASP 2025.** High value: often reaches cloud metadata and internal services.
 

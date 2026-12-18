@@ -1,4 +1,4 @@
-# 🧠 Using AI Assistants Responsibly
+# Using AI Assistants Responsibly
 
 AI can multiply your output — or get you banned for spam. Use it as an assistant, never as an author. See also [ai-era-hunting.md](../00-getting-started/ai-era-hunting.md).
 

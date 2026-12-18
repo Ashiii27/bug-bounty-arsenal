@@ -1,4 +1,4 @@
-# 🧵 API Security (REST)
+# API Security (REST)
 
 APIs are the dominant attack surface in modern apps. Mapped to the [OWASP API Security Top 10 (2023)](https://owasp.org/API-Security/editions/2023/en/0x00-header/).
 

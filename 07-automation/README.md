@@ -1,4 +1,4 @@
-# 🤖 Automation & Monitoring
+# Automation & Monitoring
 
 Automation's job is **finding surface and change**, not finding bugs for you. Use it to free time for manual testing.
 

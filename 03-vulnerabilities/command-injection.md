@@ -1,4 +1,4 @@
-# ⚙️ OS Command Injection
+# OS Command Injection
 
 ## What it is
 User input reaches a shell/OS command. Leads to RCE.

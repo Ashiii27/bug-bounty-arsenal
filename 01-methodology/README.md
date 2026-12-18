@@ -1,4 +1,4 @@
-# 🧭 The Complete Bug Bounty Workflow
+# The Complete Bug Bounty Workflow
 
 ```
  ┌────────────┐   ┌──────────┐   ┌──────────────┐   ┌──────────────┐   ┌───────────┐   ┌──────────┐

@@ -1,4 +1,4 @@
-# 📝 Writing Nuclei Templates
+# Writing Nuclei Templates
 
 Nuclei runs YAML templates against targets. Writing your own lets you re-detect a bug across a whole scope and monitor for regressions.
 

@@ -1,4 +1,4 @@
-# 🏠 Host Header Attacks
+# Host Header Attacks
 
 ## What it is
 App trusts the `Host` (or `X-Forwarded-Host`) header to build URLs, route, or make security decisions.

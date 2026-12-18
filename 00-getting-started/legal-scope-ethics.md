@@ -1,4 +1,4 @@
-# ⚖️ Legal, Scope & Ethics
+# Legal, Scope & Ethics
 
 Breaking these rules is the fastest way to lose your account, your bounty, or face legal action. Learn them before you send a single request.
 

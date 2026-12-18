@@ -1,4 +1,4 @@
-# 🤖 Bug Bounty in the AI Era (2026)
+# Bug Bounty in the AI Era (2026)
 
 The industry changed a lot in 2025–2026. Here's what you need to know to stay effective, and stay welcome.
 
@@ -15,8 +15,8 @@ The industry changed a lot in 2025–2026. Here's what you need to know to stay 
 1. **Go deep, not wide.** Pick fewer targets. Understand roles, workflows, money flows and trust boundaries.
 2. **Hunt what automation can't:** IDOR across multi-tenant boundaries, workflow/state abuse, race conditions, auth flow logic, chained low-severity issues into high impact.
 3. **Use AI as an assistant, not an author:**
-   - ✅ Summarize large JS bundles, explain unfamiliar code, draft a Nuclei template, brainstorm attack ideas for a feature, polish report wording
-   - ❌ Submit anything you haven't personally reproduced; paste a model's "possible vulnerability" as a finding; invent impact
+   -  Summarize large JS bundles, explain unfamiliar code, draft a Nuclei template, brainstorm attack ideas for a feature, polish report wording
+   -  Submit anything you haven't personally reproduced; paste a model's "possible vulnerability" as a finding; invent impact
 4. **Every report needs a working, reproducible PoC** and real, demonstrated impact.
 5. **Protect target data.** Don't paste confidential program data, tokens or PII into third-party AI tools unless the program allows it.
 6. **Learn AI security itself.** It's where the new, less-crowded scope is.

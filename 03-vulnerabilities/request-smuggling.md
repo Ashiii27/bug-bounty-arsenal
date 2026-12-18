@@ -1,4 +1,4 @@
-# 🚚 HTTP Request Smuggling / Desync
+# HTTP Request Smuggling / Desync
 
 ## What it is
 Front-end and back-end disagree on where one request ends, so attacker bytes are prepended to another user's request. Advanced but high impact.

@@ -1,4 +1,4 @@
-# 📄 XML External Entity (XXE)
+# XML External Entity (XXE)
 
 ## What it is
 An XML parser processes attacker-defined external entities → file read, SSRF, sometimes RCE/DoS.

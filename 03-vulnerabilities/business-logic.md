@@ -1,4 +1,4 @@
-# 🧠 Business Logic Flaws
+# Business Logic Flaws
 
 **72% of surveyed researchers in 2026 named business logic as their top focus** — automation and AI can't understand what an app is *supposed* to do. This is where to differentiate yourself.
 

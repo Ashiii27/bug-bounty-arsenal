@@ -1,4 +1,4 @@
-# 🔓 Broken Access Control & IDOR
+# Broken Access Control & IDOR
 
 **#1 on OWASP Top 10:2025 and the most consistently paid bug class in bug bounty.** Hard to automate, so it stays valuable in the AI era.
 

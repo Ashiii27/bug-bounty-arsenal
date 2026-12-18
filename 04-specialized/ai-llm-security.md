@@ -1,4 +1,4 @@
-# 🤖 AI / LLM / Agent Security
+# AI / LLM / Agent Security
 
 The **fastest-growing bounty category in 2026** — platforms reported AI vulnerability reports up ~210% year over year, with prompt injection up ~540%. New, less-crowded scope. Mapped to the [OWASP Top 10 for LLM Applications](https://genai.owasp.org/) and the OWASP Top 10 for Agentic Applications (ASI01–ASI10, released Dec 2025).
 

@@ -1,4 +1,4 @@
-# 🗃️ Web Cache Poisoning & Deception
+# Web Cache Poisoning & Deception
 
 ## Cache Poisoning
 Get a harmful response **stored** in a shared cache and served to other users.

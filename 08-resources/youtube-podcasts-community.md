@@ -1,4 +1,4 @@
-# 📺 YouTube, Podcasts & Communities
+# YouTube, Podcasts & Communities
 
 ## YouTube channels
 - **NahamSec** — bug bounty hunts, interviews, beginner guidance.

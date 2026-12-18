@@ -1,4 +1,4 @@
-# ⌨️ Burp Suite Shortcuts & Quick Workflow
+# ⌨ Burp Suite Shortcuts & Quick Workflow
 
 ## Default shortcuts (configurable in Settings → Hotkeys)
 | Action | Shortcut |

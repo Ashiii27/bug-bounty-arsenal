@@ -1,4 +1,4 @@
-# 🧯 Mishandling of Exceptional Conditions (Fail-Open)
+# Mishandling of Exceptional Conditions (Fail-Open)
 
 **A10, new in OWASP Top 10:2025.** Bugs that appear when the app hits an abnormal/edge condition and handles it insecurely.
 

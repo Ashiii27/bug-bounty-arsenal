@@ -1,4 +1,4 @@
-# 🧩 JavaScript Analysis
+# JavaScript Analysis
 
 Modern apps ship their entire frontend (and a map of the backend API) in JS. This is one of the highest-ROI recon activities.
 

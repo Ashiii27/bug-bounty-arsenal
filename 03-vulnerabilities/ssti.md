@@ -1,4 +1,4 @@
-# 🧨 Server-Side Template Injection (SSTI)
+# Server-Side Template Injection (SSTI)
 
 ## What it is
 User input is embedded into a server-side template and evaluated, often leading to RCE.

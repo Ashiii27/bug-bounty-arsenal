@@ -1,4 +1,4 @@
-# 🧠 Mindset, Routine & Avoiding Burnout
+# Mindset, Routine & Avoiding Burnout
 
 Bug bounty is a marathon with irregular rewards. Managing your head is as important as technique.
 

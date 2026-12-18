@@ -1,4 +1,4 @@
-# 🪙 JSON Web Token (JWT) Attacks
+# JSON Web Token (JWT) Attacks
 
 ## Where to look
 `Authorization: Bearer`, cookies, any base64 `xxx.yyy.zzz` token.

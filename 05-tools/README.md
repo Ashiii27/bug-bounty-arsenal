@@ -1,4 +1,4 @@
-# 🧰 Master Tool Catalog
+# Master Tool Catalog
 
 Install most of these with [`scripts/install.sh`](../scripts/install.sh). Learn each tool **manually** before putting it in automation. One example command per tool — see each tool's docs for full options.
 

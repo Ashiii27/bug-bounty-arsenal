@@ -1,4 +1,4 @@
-# 🎭 Cross-Site Request Forgery (CSRF)
+# Cross-Site Request Forgery (CSRF)
 
 ## What it is
 A victim's browser is tricked into sending a state-changing request to a site where they're authenticated, using their cookies.

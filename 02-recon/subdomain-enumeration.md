@@ -1,4 +1,4 @@
-# 🌐 Subdomain Enumeration
+# Subdomain Enumeration
 
 ## 1. Passive sources
 

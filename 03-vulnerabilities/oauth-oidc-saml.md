@@ -1,4 +1,4 @@
-# 🔗 OAuth / OIDC / SAML
+# OAuth / OIDC / SAML
 
 Rich, high-value area: auth flows are complex and easy to misconfigure.
 

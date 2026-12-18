@@ -1,4 +1,4 @@
-# ✍️ Blogs, Writeups & Newsletters
+# Blogs, Writeups & Newsletters
 
 Reading real writeups is the fastest way to learn what actually gets found and paid.
 

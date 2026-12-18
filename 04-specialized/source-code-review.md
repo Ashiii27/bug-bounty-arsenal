@@ -1,4 +1,4 @@
-# 🔬 Source Code Review
+# Source Code Review
 
 When the target is open source (or you got source via `.git`/source maps/mobile decompile), reading code finds bugs scanners miss and lets you write airtight reports.
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 Bug Bounty Arsenal
+# Bug Bounty Arsenal
 
 **A complete, practical, 2026-ready bug bounty handbook: methodology, recon, every major vulnerability class, tools (with usage), automation scripts, reporting templates and the best resources.**
 
@@ -12,11 +12,11 @@ Maintained by **Ashish** ([@Ashiii27](https://github.com/Ashiii27))
 
 </div>
 
-> ⚠️ **Read [DISCLAIMER.md](DISCLAIMER.md) first.** Everything here is for **authorized testing only**: bug bounty programs, VDPs, your own labs, or written permission. Always read the program policy and stay in scope.
+>  **Read [DISCLAIMER.md](DISCLAIMER.md) first.** Everything here is for **authorized testing only**: bug bounty programs, VDPs, your own labs, or written permission. Always read the program policy and stay in scope.
 
 ---
 
-## 🗺️ How to use this repo
+## How to use this repo
 
 | If you are... | Start here |
 |---|---|
@@ -26,7 +26,7 @@ Maintained by **Ashish** ([@Ashiii27](https://github.com/Ashiii27))
 | Setting up a machine | [`scripts/install.sh`](scripts/install.sh) + [05-tools](05-tools/README.md) |
 | Writing a report | [06-reporting](06-reporting/README.md) + [templates/](templates/) |
 
-## 📂 Structure
+## Structure
 
 ```
 bug-bounty-arsenal/
@@ -45,7 +45,7 @@ bug-bounty-arsenal/
 └── cheatsheets/            One-page quick references
 ```
 
-## 🧭 Full index
+## Full index
 
 ### 00 · Getting started
 - [Learning roadmap (0 → first bounty)](00-getting-started/roadmap.md)
@@ -106,7 +106,7 @@ See the [vulnerability index](03-vulnerabilities/README.md) (mapped to OWASP Top
 - [Mindset, routine & avoiding burnout](09-career/mindset-routine.md)
 - [Money, taxes & going full time](09-career/money-and-career.md)
 
-## ⚡ Quick start
+## Quick start
 
 ```bash
 git clone https://github.com/Ashiii27/bug-bounty-arsenal.git
@@ -127,7 +127,7 @@ echo "admin.example.com" > out-of-scope.txt
 ./scripts/recon.sh -d example.com -s scope.txt -x out-of-scope.txt
 ```
 
-## 🧠 The five rules
+## The five rules
 
 1. **Scope is law.** Out-of-scope testing can get you banned or worse.
 2. **Depth beats breadth.** Learn one app better than its developers do.
@@ -135,10 +135,10 @@ echo "admin.example.com" > out-of-scope.txt
 4. **Verify everything yourself.** Never submit a scanner or AI output you haven't reproduced.
 5. **Consistency compounds.** A little every day beats a weekend binge.
 
-## 🤝 Contributing
+## Contributing
 
 PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). If this helped you land a bounty, a ⭐ is appreciated.
 
-## 📜 License
+## License
 
 [MIT](LICENSE) © 2026 Ashish (@Ashiii27)

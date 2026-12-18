@@ -1,4 +1,4 @@
-# 🔭 Recon Overview
+# Recon Overview
 
 Recon answers one question: **what exists that I'm allowed to test, and what is most likely to be vulnerable?**
 

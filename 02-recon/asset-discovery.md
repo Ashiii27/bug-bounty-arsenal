@@ -1,4 +1,4 @@
-# 🏢 Asset Discovery (Beyond Subdomains)
+# Asset Discovery (Beyond Subdomains)
 
 For wide-scope programs ("any asset owned by Company"), the best bugs are on assets nobody else found.
 
@@ -9,9 +9,9 @@ For wide-scope programs ("any asset owned by Company"), the best bugs are on ass
 ## Root domain discovery
 ```bash
 # Reverse WHOIS (same registrant org/email)
-#   whoxy.com, viewdns.info/reversewhois, SecurityTrails
+# whoxy.com, viewdns.info/reversewhois, SecurityTrails
 # Shared analytics IDs (Google Analytics / GTM)
-#   builtwith.com relationships, https://github.com/Josue87/AnalyticsRelationships
+# builtwith.com relationships, https://github.com/Josue87/AnalyticsRelationships
 # Same favicon / same TLS cert org
 tlsx -l ips.txt -so -silent   # cert subject org
 ```
@@ -30,7 +30,7 @@ mapcidr -cl cidrs.txt -silent > ips.txt
 naabu -list ips.txt -top-ports 1000 -rate 500 -silent -o open_ports.txt
 httpx -l open_ports.txt -title -status-code -tech-detect -silent
 ```
-⚠️ Cloud IPs (AWS/GCP/Azure) in a company's range today may belong to someone else tomorrow. Verify ownership before testing.
+ Cloud IPs (AWS/GCP/Azure) in a company's range today may belong to someone else tomorrow. Verify ownership before testing.
 
 ## Search engines for internet-wide scans
 | Engine | Example query |

@@ -1,4 +1,4 @@
-# 🧟 Insecure Deserialization
+# Insecure Deserialization
 
 ## What it is
 Untrusted serialized data is deserialized into objects, enabling object/gadget-chain attacks → often RCE.

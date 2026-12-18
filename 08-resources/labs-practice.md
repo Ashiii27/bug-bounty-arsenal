@@ -1,4 +1,4 @@
-# 🧪 Labs & Practice
+# Labs & Practice
 
 Build skill safely on intentionally vulnerable targets before (and alongside) real programs.
 

@@ -1,4 +1,4 @@
-# 🔵 Caido
+# Caido
 
 [Caido](https://caido.io) is a modern, lightweight web proxy (Rust) that many hunters use instead of, or alongside, Burp. Clean UI, fast, scriptable, good free tier.
 

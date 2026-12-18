@@ -1,4 +1,4 @@
-# 🕵️ OSINT, Dorking & Leaked Secrets
+# OSINT, Dorking & Leaked Secrets
 
 ## Google dorks
 ```

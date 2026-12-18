@@ -1,4 +1,4 @@
-# 📤 File Upload Vulnerabilities
+# File Upload Vulnerabilities
 
 ## Where to look
 Avatars, document/image uploads, import features, attachments, profile backgrounds, CSV/XLSX import, "upload from URL" (→ [SSRF](ssrf.md)).

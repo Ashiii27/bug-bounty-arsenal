@@ -1,4 +1,4 @@
-# 🗂️ Path Traversal & Local File Inclusion
+# Path Traversal & Local File Inclusion
 
 ## What it is
 Manipulating a file path parameter to read/write files outside the intended directory (LFI = include/execute them).

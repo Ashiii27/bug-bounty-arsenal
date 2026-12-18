@@ -1,4 +1,4 @@
-# 📁 Content & Endpoint Discovery
+# Content & Endpoint Discovery
 
 ## Crawling
 ```bash
@@ -48,8 +48,8 @@ ffuf -u https://app.example.com/FUZZ -w words.txt -e .php,.bak,.old,.zip,.json -
 feroxbuster -u https://app.example.com -w raft-medium-words.txt --rate-limit 50 -d 3
 
 # Tech-specific wordlists matter more than size:
-#   Spring Boot → actuator paths; IIS → shortname scan (shortscan); PHP/Laravel → .env, telescope, horizon
-#   Assetnote wordlists: https://wordlists.assetnote.io
+# Spring Boot → actuator paths; IIS → shortname scan (shortscan); PHP/Laravel → .env, telescope, horizon
+# Assetnote wordlists: https://wordlists.assetnote.io
 ```
 
 **Always use `-ac` (auto-calibrate) or filter by size/words**: many apps return 200 for everything.

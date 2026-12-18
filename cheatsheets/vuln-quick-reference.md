@@ -1,4 +1,4 @@
-# 🧾 Vulnerability Quick Reference
+# Vulnerability Quick Reference
 
 First-move probes per class. Full guides in [`03-vulnerabilities/`](../03-vulnerabilities/README.md). Keep it in scope & benign.
 

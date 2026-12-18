@@ -1,4 +1,4 @@
-# ⛓️ Web3 & Smart Contract Security
+# Web3 & Smart Contract Security
 
 Huge payouts (critical DeFi bugs can pay six/seven figures on [Immunefi](https://immunefi.com)), but a steep learning curve and high bar for proof. Mostly **code review** of Solidity/Rust contracts + understanding economic/protocol logic.
 

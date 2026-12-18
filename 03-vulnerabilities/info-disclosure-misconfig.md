@@ -1,4 +1,4 @@
-# 🔍 Information Disclosure & Security Misconfiguration
+# Information Disclosure & Security Misconfiguration
 
 **A02 on OWASP Top 10:2025** (Security Misconfiguration moved up to #2).
 

@@ -1,4 +1,4 @@
-# 🍎 iOS App Security
+# iOS App Security
 
 Harder to set up than Android (needs a jailbroken device for deep dynamic work), but less competition.
 

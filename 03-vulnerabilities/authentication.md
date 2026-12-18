@@ -1,4 +1,4 @@
-# 🔑 Authentication & 2FA Flaws
+# Authentication & 2FA Flaws
 
 ## Where to look
 Login, registration, password reset, email/phone change, 2FA/MFA, session management, "remember me", magic links, SSO.

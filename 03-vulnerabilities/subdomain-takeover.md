@@ -1,4 +1,4 @@
-# 🪧 Subdomain Takeover
+# Subdomain Takeover
 
 ## What it is
 A DNS record (usually CNAME) points to a third-party service that no longer owns the resource, so you can claim it and serve content on the target's subdomain.

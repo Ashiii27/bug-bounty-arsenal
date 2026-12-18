@@ -1,4 +1,4 @@
-# 🏛️ Bug Bounty Platforms
+# Bug Bounty Platforms
 
 > Payout figures and program counts change constantly: check each platform directly. Below is how they *differ*, which is what matters when choosing.
 

@@ -1,4 +1,4 @@
-# 🤖 Android App Security
+# Android App Security
 
 ## Setup
 - Rooted device or emulator (Genymotion / Android Studio AVD), [Frida](https://frida.re/), [objection](https://github.com/sensepost/objection), [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF).

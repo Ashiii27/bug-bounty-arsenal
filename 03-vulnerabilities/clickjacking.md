@@ -1,4 +1,4 @@
-# 🖱️ Clickjacking
+# Clickjacking
 
 ## What it is
 The target page is framed by an attacker site and overlaid so the victim clicks something they didn't intend.

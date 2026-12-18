@@ -1,4 +1,4 @@
-# 🎯 Choosing a Target
+# Choosing a Target
 
 ## Signals of a good program
 

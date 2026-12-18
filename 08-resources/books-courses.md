@@ -1,4 +1,4 @@
-# 📚 Books & Courses
+# Books & Courses
 
 ## Books
 | Book | Why |

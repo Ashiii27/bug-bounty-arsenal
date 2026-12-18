@@ -1,4 +1,4 @@
-# ↪️ Open Redirect
+# ↪ Open Redirect
 
 ## What it is
 App redirects to a user-controlled URL without validation. Low on its own, but a great **chaining primitive**.

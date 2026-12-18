@@ -1,4 +1,4 @@
-# 📝 Note-Taking & Organization
+# Note-Taking & Organization
 
 Good notes = more bugs + fewer duplicates of your own work + faster reports.
 

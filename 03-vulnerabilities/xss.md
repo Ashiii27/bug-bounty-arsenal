@@ -1,4 +1,4 @@
-# 💉 Cross-Site Scripting (XSS)
+# Cross-Site Scripting (XSS)
 
 ## What it is
 Attacker-controlled data is interpreted as JavaScript in a victim's browser.

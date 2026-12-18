@@ -1,4 +1,4 @@
-# 🔺 GraphQL Security
+# GraphQL Security
 
 ## Find it
 `/graphql`, `/graphiql`, `/v1/graphql`, `/api/graphql`, `/query`, `/gql`, Altair/Playground. Look in JS for queries even when there's no console.

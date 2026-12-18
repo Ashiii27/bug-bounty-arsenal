@@ -1,4 +1,4 @@
-# 🟠 Burp Suite Setup & Extensions
+# Burp Suite Setup & Extensions
 
 Burp is the single most important tool. Community edition works to start; Pro adds the active scanner, unthrottled Intruder, and more.
 

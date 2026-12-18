@@ -1,4 +1,4 @@
-# ⚡ Recon One-Liners Cheatsheet
+# Recon One-Liners Cheatsheet
 
 > Authorized, in-scope targets only. Rate-limit active steps. `$D` = domain.
 

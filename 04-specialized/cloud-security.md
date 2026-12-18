@@ -1,4 +1,4 @@
-# ☁️ Cloud Security (AWS / GCP / Azure)
+# Cloud Security (AWS / GCP / Azure)
 
 Only test cloud assets **owned by and in scope for** the program. Cloud IPs rotate — confirm ownership.
 

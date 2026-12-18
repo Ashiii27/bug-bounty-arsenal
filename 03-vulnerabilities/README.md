@@ -1,4 +1,4 @@
-# 🐛 Vulnerability Index
+# Vulnerability Index
 
 Every page follows: **What it is → Where to look → How to test → Bypasses → Impact → Fix → References.**
 

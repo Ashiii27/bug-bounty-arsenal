@@ -1,4 +1,4 @@
-# 🔌 WebSocket Security
+# WebSocket Security
 
 ## Where to look
 Real-time features: chat, notifications, collaborative editing, live dashboards, trading, multiplayer. Endpoints `ws://` / `wss://`.

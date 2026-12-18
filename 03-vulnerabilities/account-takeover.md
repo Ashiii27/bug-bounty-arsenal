@@ -1,4 +1,4 @@
-# 👤 Account Takeover (ATO) Chains
+# Account Takeover (ATO) Chains
 
 ATO is an *outcome*, usually reached by chaining smaller issues. This page is a thinking map.
 

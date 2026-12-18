@@ -1,4 +1,4 @@
-# 📝 Writing Reports That Get Paid
+# Writing Reports That Get Paid
 
 A great bug with a bad report gets closed as "need more info" or lowballed. The report is the product you're actually selling.
 

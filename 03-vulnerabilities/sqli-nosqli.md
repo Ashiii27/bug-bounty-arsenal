@@ -1,4 +1,4 @@
-# 🗄️ SQL & NoSQL Injection
+# SQL & NoSQL Injection
 
 ## What it is
 Untrusted input alters a database query. Still appears in bounties via ORMs misused, raw queries, reporting/search features, and legacy endpoints.

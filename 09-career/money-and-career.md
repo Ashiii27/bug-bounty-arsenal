@@ -1,4 +1,4 @@
-# 💰 Money, Taxes & Going Full-Time
+# Money, Taxes & Going Full-Time
 
 Not financial or legal advice — general guidance. Rules vary by country; consult a professional.
 

@@ -1,4 +1,4 @@
-# 🧬 Prototype Pollution (JS)
+# Prototype Pollution (JS)
 
 ## What it is
 Injecting properties into `Object.prototype` in JavaScript, affecting all objects → DoS, property injection, XSS, sometimes RCE (server-side Node).

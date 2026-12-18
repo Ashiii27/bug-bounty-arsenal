@@ -1,4 +1,4 @@
-# 🖥️ Thick Client, Desktop & Electron Apps
+# Thick Client, Desktop & Electron Apps
 
 Less-tested surface; often in scope for programs that ship desktop software.
 

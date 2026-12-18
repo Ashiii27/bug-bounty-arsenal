@@ -1,4 +1,4 @@
-# 🌍 CORS Misconfiguration
+# CORS Misconfiguration
 
 ## What it is
 A permissive Cross-Origin Resource Sharing policy lets a malicious site read authenticated responses from the target.
@@ -9,10 +9,10 @@ APIs returning sensitive data, endpoints with `Access-Control-Allow-Origin` (ACA
 ## How to test
 Send various `Origin` headers and inspect response ACAO/ACAC:
 ```
-Origin: https://evil.com          → ACAO reflects evil.com + ACAC true?  🔴 critical
+Origin: https://evil.com          → ACAO reflects evil.com + ACAC true?   critical
 Origin: https://target.com.evil.com → prefix/suffix trust bug?
 Origin: https://eviltarget.com     → substring match bug?
-Origin: null                        → ACAO: null + ACAC true? (sandbox iframe sends null) 🔴
+Origin: null                        → ACAO: null + ACAC true? (sandbox iframe sends null)
 Origin: http://sub.target.com       → trusts all subdomains (chain with subdomain XSS/takeover)
 ```
 Exploit: host JS on an allowed origin that `fetch`es the sensitive endpoint `with credentials` and exfiltrates the response.

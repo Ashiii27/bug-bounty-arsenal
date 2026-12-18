@@ -1,4 +1,4 @@
-# 📨 postMessage & DOM-Based Bugs
+# postMessage & DOM-Based Bugs
 
 ## postMessage
 Cross-window messaging (`window.postMessage`) is a common client-side bug source.
